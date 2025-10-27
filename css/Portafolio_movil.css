@@ -1,0 +1,58 @@
+/* Diseño para móviles (≤480px) */
+
+.bio-section {
+    display: flex;
+    justify-content: center;
+}
+
+.bio-card {
+    width: 100%;
+    padding: 1.5rem;
+}
+
+.data-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.photo-container {
+    justify-content: center;
+}
+
+.photo-space {
+    width: 160px;
+    height: 192px;
+}
+
+.guides-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.guide-card {
+    width: 100%;
+}
+
+.foda-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+header {
+    padding: 1.5rem 0;
+}
+
+section {
+    padding: 2rem 0;
+}

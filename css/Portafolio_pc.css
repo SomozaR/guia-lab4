@@ -1,0 +1,46 @@
+/* Diseño para escritorio (≥769px) */
+
+.bio-section {
+    display: flex;
+    justify-content: center;
+}
+
+.bio-card {
+    width: 90%;
+    max-width: 1000px;
+}
+
+.data-section {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.photo-container {
+    justify-content: flex-start;
+}
+
+.photo-space {
+    margin-bottom: 0;
+}
+
+.guides-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.guide-content {
+    height: 100%;
+}
+
+.foda-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.foda-category {
+    height: 100%;
+}
